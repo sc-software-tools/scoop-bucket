@@ -7,7 +7,7 @@
         "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/blob/main/LICENSE"
     },
     "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.6/PulseStudio_v1.2.6_Portable.zip",
-    "hash": "4616647912d1ac891cdda2f389bbd5a53b63716cffda060fae971a79c4d9d33c",
+    "hash": "aa33b9fd55dfce59602f12e95bd20326b5d564b62a39be7532a315d75287e141",
     "extract_dir": "PulseStudio",
     "shortcuts": [
         [
