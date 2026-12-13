@@ -1,13 +1,13 @@
 {
-    "version": "1.2.8",
+    "version": "1.2.9",
     "description": "Pulse Studio: Build a full song in minutes from 390 loops in 17 styles, then make it yours with pads, piano roll, mixer and effects. One-time purchase.",
-    "homepage": "https://sc-software-tools.github.io/sc-utility-suite-dist/pulse-studio.html",
+    "homepage": "https://apps.scsoftwarehq.com/pulse-studio.html",
     "license": {
         "identifier": "Proprietary",
         "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/blob/main/LICENSE"
     },
-    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/PulseStudio_v1.2.8_Portable.zip",
-    "hash": "4706efd4863208b24bc1e71b76a000c5e20012f50139ccc7cfe4915151857dc7",
+    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/PulseStudio_v1.2.9_Portable.zip",
+    "hash": "45cdf01cf3f7fab5c09d7132b08f0fe4dfe8f9ebf38faba23f78f9946f5ddf7b",
     "extract_dir": "PulseStudio",
     "shortcuts": [
         [

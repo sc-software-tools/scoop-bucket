@@ -1,13 +1,13 @@
 {
-    "version": "1.2.8",
+    "version": "1.2.9",
     "description": "SC ROM & Disc Smith: Shrink your emulator game disc images to compact CHD files, check every byte, and convert them back when you need to. One-time purchase.",
-    "homepage": "https://sc-software-tools.github.io/sc-utility-suite-dist/chd-converter.html",
+    "homepage": "https://apps.scsoftwarehq.com/chd-converter.html",
     "license": {
         "identifier": "Proprietary",
         "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/blob/main/LICENSE"
     },
-    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/RomDiscSmith_v1.2.8_Portable.zip",
-    "hash": "e53ea7c325693994a16c30e498e82f376298b8c2dcbf754bb6c4d078ebb71fdb",
+    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/RomDiscSmith_v1.2.9_Portable.zip",
+    "hash": "df86ca26ceae982f7c5b85f84b0a94b70abc98ea05f0c7bc254f028cceee3da3",
     "extract_dir": "RomDiscSmith",
     "shortcuts": [
         [
