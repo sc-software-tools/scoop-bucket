@@ -1,13 +1,13 @@
 {
-    "version": "1.2.7",
+    "version": "1.2.8",
     "description": "Screen Lens: Record your screen or an area as MP4 or animated GIF, no watermark. Free; optional one-time PRO upgrade.",
     "homepage": "https://sc-software-tools.github.io/sc-utility-suite-dist/screen-recorder.html",
     "license": {
         "identifier": "Freeware",
         "url": "https://sc-software-tools.github.io/sc-utility-suite-dist/"
     },
-    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/ScreenLens_v1.2.7_Portable.zip",
-    "hash": "3d34e06bae2ca11f3597f2d084bb36e51e92f4b3f8e487a1286cb524c0ec1f6f",
+    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/ScreenLens_v1.2.8_Portable.zip",
+    "hash": "a8e882534373108669452139e9d172c9a059c9140b9d0a0b26c13b7468709c39",
     "extract_dir": "ScreenLens",
     "shortcuts": [
         [
