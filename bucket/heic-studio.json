@@ -1,13 +1,13 @@
 {
-    "version": "1.2.8",
+    "version": "1.2.9",
     "description": "HEIC Studio: Convert HEIC, HEIF, AVIF and WebP photos to JPG, PNG, WebP or PDF offline. Free; optional one-time PRO upgrade.",
     "homepage": "https://sc-software-tools.github.io/sc-utility-suite-dist/heic-to-jpg.html",
     "license": {
         "identifier": "Freeware",
         "url": "https://sc-software-tools.github.io/sc-utility-suite-dist/"
     },
-    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/HeicStudio_v1.2.8_Portable.zip",
-    "hash": "43f5e166d4286fafe9e460fa7fcd31ff091b6407641665593688cc547bd8c395",
+    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.9/HeicStudio_v1.2.9_Portable.zip",
+    "hash": "d073264930be905c4fbba736b0acec66dc122fc830b0f6fc8b8fa96fbcca630e",
     "extract_dir": "HeicStudio",
     "shortcuts": [
         [
