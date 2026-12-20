@@ -1,13 +1,13 @@
 {
-    "version": "1.2.9",
+    "version": "1.2.10",
     "description": "Dup Scrub: Find duplicate files and photos and move the copies to the Recycle Bin. Free; optional one-time PRO upgrade.",
-    "homepage": "https://sc-software-tools.github.io/sc-utility-suite-dist/duplicate-finder.html",
+    "homepage": "https://apps.scsoftwarehq.com/duplicate-finder.html",
     "license": {
         "identifier": "Freeware",
-        "url": "https://sc-software-tools.github.io/sc-utility-suite-dist/"
+        "url": "https://apps.scsoftwarehq.com/"
     },
-    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.9/DupScrub_v1.2.9_Portable.zip",
-    "hash": "8bc2a2fce8fce4a5a655ee6bf1b9767ccba21343b278c1fc8a745a6a3d609538",
+    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.10/DupScrub_v1.2.10_Portable.zip",
+    "hash": "3e47d7a0067081c5265d168c2cb5fa440be37336f49940ddbca915e5abf07f30",
     "extract_dir": "DupScrub",
     "shortcuts": [
         [
