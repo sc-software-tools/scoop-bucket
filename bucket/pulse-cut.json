@@ -1,13 +1,13 @@
 {
-    "version": "1.2.1",
+    "version": "1.2.2",
     "description": "SC Pulse Cut: simple video editor for TikTok, YouTube Shorts, Instagram Reels and YouTube. Free, no watermark; optional one-time Premium.",
     "homepage": "https://apps.scsoftwarehq.com/pulse-cut.html",
     "license": {
         "identifier": "Freeware",
         "url": "https://apps.scsoftwarehq.com/"
     },
-    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.2.1/PulseCut_v1.2.1_Portable.zip",
-    "hash": "0dacddc6c370a019301f236586e150240ddf4a2cb46cb9667845182b7922e6c6",
+    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.2.2/PulseCut_v1.2.2_Portable.zip",
+    "hash": "a03eea502958c2974cc84b4aafa94d7c80cda562fb0bd7ab59cdb6380e49b81f",
     "extract_dir": "PulseCut",
     "shortcuts": [
         [
