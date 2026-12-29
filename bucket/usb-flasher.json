@@ -1,13 +1,13 @@
 {
-    "version": "1.2.13",
+    "version": "1.2.14",
     "description": "USB Flasher: Write bootable ISO and IMG images to USB drives and verify them. Free; optional one-time PRO upgrade.",
     "homepage": "https://apps.scsoftwarehq.com/usb-imager.html",
     "license": {
         "identifier": "Freeware",
         "url": "https://apps.scsoftwarehq.com/"
     },
-    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.13/UsbFlasher_v1.2.13_Portable.zip",
-    "hash": "920b563efa771090d0c38b667298581edb0de32fbf7185b5fbabe1800e9615b2",
+    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.14/UsbFlasher_v1.2.14_Portable.zip",
+    "hash": "2a2bfddc0211037efbce8974b9cdb127208542116ab3708053d4f6f81dccc3e8",
     "extract_dir": "UsbFlasher",
     "shortcuts": [
         [
