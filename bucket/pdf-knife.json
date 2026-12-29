@@ -1,13 +1,13 @@
 {
-    "version": "1.2.14",
+    "version": "1.2.15",
     "description": "PDF Knife: Merge, split, reorder and extract PDF pages offline. Free; optional one-time PRO upgrade.",
     "homepage": "https://apps.scsoftwarehq.com/pdf-tools.html",
     "license": {
         "identifier": "Freeware",
         "url": "https://apps.scsoftwarehq.com/"
     },
-    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.14/PdfKnife_v1.2.14_Portable.zip",
-    "hash": "5dd3911fb8c006f8dc47ae813bc9d809f5fff1070087afc624eddd4683a02a53",
+    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.15/PdfKnife_v1.2.15_Portable.zip",
+    "hash": "c06da24b5ab67803ca2bad75a6b35fbbdb745f94227ca07437f0b7e4b916b7ab",
     "extract_dir": "PdfKnife",
     "shortcuts": [
         [
