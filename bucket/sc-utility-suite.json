@@ -1,13 +1,13 @@
 {
-    "version": "1.2.18",
+    "version": "1.2.19",
     "description": "SC Utility Suite: All seven SC tools in one app: HEIC, PDF, archives, video, duplicates, screen recording, USB. Free; optional one-time PRO upgrade.",
     "homepage": "https://apps.scsoftwarehq.com/",
     "license": {
         "identifier": "Freeware",
         "url": "https://apps.scsoftwarehq.com/"
     },
-    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.18/SC_Utility_Suite_v1.2.18_Portable.zip",
-    "hash": "67403be9c531a224c73a0bcb48fdf490836a3d18132db75437afbb94dc25f2b5",
+    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.19/SC_Utility_Suite_v1.2.19_Portable.zip",
+    "hash": "90d340f412d560c18900ad69a713dc76f2e0c1b14c1bb018c8fc48ded5f23d47",
     "extract_dir": "SC Utility Suite",
     "shortcuts": [
         [
