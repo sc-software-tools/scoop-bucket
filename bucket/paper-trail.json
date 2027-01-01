@@ -1,13 +1,13 @@
 {
-    "version": "1.2.13",
+    "version": "1.2.14",
     "description": "SC PaperTrail: Turn scanned receipts, invoices and letters into searchable PDFs, pick out the important details and find any document fast. One-time purchase.",
     "homepage": "https://apps.scsoftwarehq.com/receipt-organizer.html",
     "license": {
         "identifier": "Proprietary",
         "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/blob/main/LICENSE"
     },
-    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.13/PaperTrail_v1.2.13_Portable.zip",
-    "hash": "b3423c8161dd95b3eb4105f09726bb6a848267e6d77dc61efa2fae3e6a6233ae",
+    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.14/PaperTrail_v1.2.14_Portable.zip",
+    "hash": "9aeb2e67c354ab73338e7ccf55dc7784987f981ef0f0ee0ced350e35b9e9311e",
     "extract_dir": "PaperTrail",
     "shortcuts": [
         [

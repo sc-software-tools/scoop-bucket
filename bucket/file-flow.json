@@ -1,13 +1,13 @@
 {
-    "version": "1.2.13",
+    "version": "1.2.14",
     "description": "SC FileFlow: Tidy messy folders with your own rules. Preview every move first, undo any batch, and recover safely after a crash. One-time purchase.",
     "homepage": "https://apps.scsoftwarehq.com/file-organizer.html",
     "license": {
         "identifier": "Proprietary",
         "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/blob/main/LICENSE"
     },
-    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.13/FileFlow_v1.2.13_Portable.zip",
-    "hash": "2a95ce92087cbee8afd42fec7f9e788c029e217371719edd2ccbbd6d9c7da881",
+    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.14/FileFlow_v1.2.14_Portable.zip",
+    "hash": "02c394a64296da7875cc19197ebc775047c17c36f18e1ca47df5c5c03cd18555",
     "extract_dir": "FileFlow",
     "shortcuts": [
         [
