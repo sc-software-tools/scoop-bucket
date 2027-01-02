@@ -1,13 +1,13 @@
 {
-    "version": "1.2.22",
+    "version": "1.2.23",
     "description": "Media Trim: Trim video, cut without quality loss and extract audio to MP3 or WAV. Free; optional one-time PRO upgrade.",
     "homepage": "https://apps.scsoftwarehq.com/video-trimmer.html",
     "license": {
         "identifier": "Freeware",
         "url": "https://apps.scsoftwarehq.com/"
     },
-    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.22/MediaTrim_v1.2.22_Portable.zip",
-    "hash": "8af51747cdb88ca1c4ad6d0e81fe40732e76e15981ed45f8b97c747571014663",
+    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.23/MediaTrim_v1.2.23_Portable.zip",
+    "hash": "f8b9ba48d2d518668bb37776bf34e27c13b30718a61d7637bf112cf6a1c31722",
     "extract_dir": "MediaTrim",
     "shortcuts": [
         [

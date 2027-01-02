@@ -1,13 +1,13 @@
 {
-    "version": "1.2.22",
+    "version": "1.2.23",
     "description": "Archive Unpacker: Open and extract RAR, 7z, ZIP, TAR, GZ and BZ2 archives; create ZIP files. Free; optional one-time PRO upgrade.",
     "homepage": "https://apps.scsoftwarehq.com/archive-extractor.html",
     "license": {
         "identifier": "Freeware",
         "url": "https://apps.scsoftwarehq.com/"
     },
-    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.22/ArchiveUnpacker_v1.2.22_Portable.zip",
-    "hash": "fb7bc545118bfb86a6436a366a7ea2593dcf49c802098d2b295fd38222bdb902",
+    "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.23/ArchiveUnpacker_v1.2.23_Portable.zip",
+    "hash": "cc0254deb08e74acbea6cc916019adc4f2c8f527e45d74fcdbcde894508072c3",
     "extract_dir": "ArchiveUnpacker",
     "shortcuts": [
         [
